@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umar Ahmad | Flutter & Web Developer</title>
+
+<!-- SEO -->
+<meta name="description" content="Umar Ahmad – Flutter & Web Developer and SEO Specialist. Building modern, scalable, and responsive digital solutions.">
+<meta name="keywords" content="Flutter Developer, Web Developer, SEO Expert, C++, JavaScript">
+<meta name="author" content="Umar Ahmad">
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root {
+    --primary: #0F172A;       /* Dark Professional */
+    --accent: #2563EB;        /* Electric Blue */
+    --hero-bg-start: #0F172A;
+    --hero-bg-end: #1E293B;
+    --btn-gradient: linear-gradient(135deg, #2563EB, #22D3EE); /* Hire Me Gradient */
+    --card-bg: #FFFFFF;        /* White Cards */
+    --text: #111827;
+    --muted: #6B7280;
+    --shadow: rgba(0,0,0,0.1);
+    --skills-color: linear-gradient(135deg, #3B82F6, #60A5FA); /* Skills Cards Top Border */
+    --projects-color: linear-gradient(135deg, #22D3EE, #3B82F6); /* Projects Cards Top Border */
+    --header-gradient: linear-gradient(45deg,#2563EB,#22D3EE); /* Umar Ahmad gradient */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F8FAFC;
+    color: var(--text);
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 70px;
+    background: #FFFFFFCC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px var(--shadow);
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    background: var(--header-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(135deg, var(--hero-bg-start), var(--hero-bg-end));
+    color: #fff;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+.hero h2 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: var(--accent);
+}
+
+.hero p {
+    margin: 20px auto 30px;
+    max-width: 650px;
+    line-height: 1.8;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 14px 40px;
+    border-radius: 30px;
+    font-weight: 600;
+    background: var(--btn-gradient);
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.btn-main:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* SECTIONS */
+section {
+    padding: 120px 90px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 60px;
+    color: var(--primary);
+    position: relative;
+}
+
+h3::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--accent);
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    border-radius: 16px 16px 0 0;
+    background: var(--accent); /* default accent, changed below */
+}
+
+/* Skills Cards Top Border Color */
+#skills .card::before {
+    background: var(--skills-color);
+}
+
+/* Projects Cards Top Border Color */
+#projects .card::before {
+    background: var(--projects-color);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px var(--shadow);
+}
+
+.card h4 {
+    margin-bottom: 12px;
+    color: var(--primary);
+    font-size: 20px;
+}
+
+.card p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    background: var(--primary);
+    color: #fff;
+    padding: 80px 20px;
+    border-radius: 24px;
+    margin: 80px auto;
+    max-width: 700px;
+}
+
+.contact a {
+    font-size: 32px;
+    margin: 0 20px;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.contact a:hover {
+    color: var(--accent);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: var(--hero-bg-end);
+    color: #9CA3AF;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    section { padding: 90px 35px; }
+    .hero h2 { font-size: 42px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Umar Ahmad</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h2>Flutter & <span>Web Developer</span></h2>
+<p>I create scalable, modern, and SEO-friendly applications with clean architecture and professional design. Focused on freelance projects, internships, and real-world solutions.</p>
+<a href="#contact" class="btn-main">Hire Me</a>
+</div>
+</section>
+
+<section id="about">
+<h3>About Me</h3>
+<p style="max-width:850px;margin:auto;text-align:center;line-height:1.9;color:var(--text);">
+I am a professional Flutter and Web Developer with experience in responsive design, SEO-optimized websites, and modern application architecture. I transform ideas into real digital products while continuously improving my skills.
+</p>
+</section>
+
+<section id="skills">
+<h3>Skills</h3>
+<div class="grid">
+<div class="card"><h4>Flutter & Dart</h4><p>Cross-platform mobile app development with modern UI/UX.</p></div>
+<div class="card"><h4>Web Development</h4><p>HTML, CSS, JavaScript, responsive and SEO-friendly web solutions.</p></div>
+<div class="card"><h4>C++ Programming</h4><p>OOP, file handling, and logic-based programming for real-world problems.</p></div>
+<div class="card"><h4>SEO</h4><p>On-page SEO, technical SEO, and website optimization strategies.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h3>Projects</h3>
+<div class="grid">
+<div class="card"><h4>Flutter Task Manager</h4><p>Modern Flutter app with clean UI and smooth UX.</p></div>
+<div class="card"><h4>Developer Portfolio</h4><p>Professional portfolio website with SEO-friendly structure.</p></div>
+<div class="card"><h4>SEO Business Website</h4><p>Optimized site focused on performance and ranking.</p></div>
+<div class="card"><h4>C++ Management System</h4><p>Console-based system using real-world logic.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h3>Contact Me</h3>
+<a href="mailto:umar.ahmad.dev@email.com"><i class="fas fa-envelope"></i></a>
+<a href="https://github.com/umrcode/Umar-Ahmad" target="_blank"><i class="fab fa-github"></i></a>
+<a href="https://www.linkedin.com/in/umar-ahmad-495946272" target="_blank"><i class="fab fa-linkedin"></i></a>
+</section>
+
+<footer>
+© 2025 Umar Ahmad · All Rights Reserved
+</footer>
+
+</body>
+</html>
